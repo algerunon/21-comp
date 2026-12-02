@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>21 Computer — Build, Repair &amp; Consultant PC di Madiun</title>
+  <meta name="description" content="Toko part komputer, jasa rakit PC sesuai budget, dan servis PC di Madiun. Part bergaransi, konsultasi gratis via WhatsApp." />
+  <meta property="og:title" content="21 Computer — Build, Repair &amp; Consultant PC" />
+  <meta property="og:description" content="Part komputer bergaransi, rakit PC sesuai budget, dan servis PC di Madiun." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0d0c0b" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://images.unsplash.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#katalog">Lompat ke katalog</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="21 Computer, kembali ke atas">
+        <span class="brand-mark">21</span>
+        <span class="brand-name">Computer</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="Buka menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav" aria-label="Navigasi utama">
+        <a href="#katalog">Katalog</a>
+        <a href="#rakit">Rakit PC</a>
+        <a href="#servis">Servis</a>
+        <a href="#kontak">Kontak</a>
+        <a class="btn btn-wa btn-sm" id="navWa" href="#" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+          WhatsApp
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Toko Komputer · Madiun</p>
+          <h1>21 Computer <span class="accent">Build, Repair,</span> dan Consultant PC</h1>
+          <p class="lead">
+            Part original bergaransi, jasa rakit PC sesuai budget, dan perbaikan PC
+            oleh teknisi berpengalaman. Konsultasi gratis via WhatsApp.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-wa" id="heroWa" href="#" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+              Konsultasi Rakit PC
+            </a>
+            <a class="btn btn-ghost" href="#katalog">Lihat Katalog</a>
+          </div>
+          <p class="hero-meta" id="heroMeta"></p>        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="art-card">
+            <svg viewBox="0 0 24 24"><use href="#i-gpu"/></svg>
+            <span>GPU</span>
+          </div>
+          <div class="art-card art-card-main">
+            <svg viewBox="0 0 24 24"><use href="#i-cpu"/></svg>
+            <span>CPU</span>
+          </div>
+          <div class="art-card">
+            <svg viewBox="0 0 24 24"><use href="#i-ram"/></svg>
+            <span>RAM</span>
+          </div>
+          <div class="art-card">
+            <svg viewBox="0 0 24 24"><use href="#i-ssd"/></svg>
+            <span>SSD</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- KENAPA KAMI -->
+    <section class="why" aria-labelledby="whyTitle">
+      <div class="container">
+        <h2 class="sr-only" id="whyTitle">Kenapa memilih 21 Computer</h2>
+        <div class="why-grid" id="whyGrid"></div>
+      </div>
+    </section>
+
+    <!-- KATALOG -->
+    <section class="section" id="katalog" aria-labelledby="katalogTitle">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">Katalog Part</p>
+          <h2 id="katalogTitle">Part Komputer yang Kami Jual</h2>
+          <p class="section-sub">Harga "mulai dari". Stok dan harga final dikonfirmasi via WhatsApp.</p>
+        </header>
+        <nav class="cat-nav" id="catNav" aria-label="Kategori part"></nav>
+        <div id="catalogRoot"></div>
+      </div>
+    </section>
+
+    <!-- RAKIT PC -->
+    <section class="section section-alt" id="rakit" aria-labelledby="rakitTitle">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">Jasa Rakit PC</p>
+          <h2 id="rakitTitle">Rakit PC Sesuai Budget</h2>
+          <p class="section-sub">Pilih paket yang paling dekat dengan budgetmu, lalu konsultasikan kebutuhanmu.</p>
+        </header>
+        <div class="tier-grid" id="tierGrid"></div>
+        <p class="tier-note">Budget berbeda? Kirim budgetmu via WhatsApp, kami susun komponennya.</p>
+      </div>
+    </section>
+
+    <!-- SERVIS -->
+    <section class="section" id="servis" aria-labelledby="servisTitle">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">Jasa Servis</p>
+          <h2 id="servisTitle">Perbaikan PC Bermasalah</h2>
+          <p class="section-sub">Harga "mulai dari". Biaya final menyesuaikan kondisi perangkat.</p>
+        </header>
+
+        <div class="servis-layout">
+          <ul class="service-list" id="serviceList"></ul>
+
+          <form class="service-form" id="serviceForm" novalidate>
+            <h3>Ajukan Servis</h3>
+            <p class="form-hint">Isi data singkat, lalu lanjutkan lewat WhatsApp.</p>
+
+            <label for="fName">Nama</label>
+            <input id="fName" name="name" type="text" autocomplete="name" required placeholder="Nama kamu" />
+
+            <label for="fWa">Nomor WhatsApp</label>
+            <input id="fWa" name="wa" type="tel" inputmode="tel" autocomplete="tel" required placeholder="08xxxxxxxxxx" />
+
+            <label for="fDevice">Jenis Perangkat</label>
+            <select id="fDevice" name="device" required>
+              <option value="">Pilih perangkat</option>
+              <option>PC Desktop</option>
+              <option>Laptop</option>
+              <option>Lainnya</option>
+            </select>
+
+            <label for="fIssue">Keluhan / Kebutuhan</label>
+            <textarea id="fIssue" name="issue" rows="3" required placeholder="Contoh: PC sering restart sendiri saat dipakai"></textarea>
+
+            <p class="form-error" id="formError" role="alert" hidden></p>
+
+            <button class="btn btn-wa btn-block" type="submit">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+              Kirim via WhatsApp
+            </button>
+            <p class="form-hint form-hint-small">Tidak ada data yang disimpan di halaman ini.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- KONTAK -->
+    <section class="section section-dark" id="kontak" aria-labelledby="kontakTitle">
+      <div class="container contact-inner">
+        <div>
+          <p class="eyebrow">Kontak</p>
+          <h2 id="kontakTitle">Mampir atau Chat Dulu?</h2>
+          <p class="section-sub">Konsultasi gratis, tanpa harus membeli. Kami bantu pilih part yang tepat.</p>
+          <a class="btn btn-wa" id="contactWa" href="#" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+            Chat WhatsApp
+          </a>
+        </div>
+        <ul class="contact-list">
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-map"/></svg>
+            <div>
+              <strong>Alamat</strong>
+              <span id="storeAddress"></span>
+              <a id="mapsLink" href="#" target="_blank" rel="noopener">Buka di Google Maps</a>
+            </div>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-clock"/></svg>
+            <div>
+              <strong>Jam Buka</strong>
+              <span id="storeHours"></span>
+              <span class="muted" id="storeHoursNote"></span>
+            </div>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+            <div>
+              <strong>WhatsApp</strong>
+              <a id="storePhone" href="#" target="_blank" rel="noopener"></a>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> 21 Computer · Madiun</p>
+      <p>Build · Repair · Consultant PC</p>
+    </div>
+  </footer>
+
+  <a class="wa-float" id="waFloat" href="#" target="_blank" rel="noopener" aria-label="Hubungi 21 Computer via WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+  </a>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
